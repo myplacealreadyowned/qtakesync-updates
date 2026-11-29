@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "build": 3400,
+      "daemonCDHash": "bb57da46b6aac3d960878c4323a6feb344c2e0ad",
+      "minimumSystemVersion": "14.0",
+      "notes": "Stations is a list: This Mac, your stations and Macs nearby. Select one to see its details and buttons in the inspector on the right. Add Station\u2026 and Check All are in the toolbar.\n\n### Changed\n- Stations: a list with an inspector instead of one long page. This Mac shows identity, visibility, the secret and shared folders, and says \"Needs attention\" when something is wrong there.\n- A nearby station with the same secret is added with Add from its row; one with a different secret shows the reason and Send Secret\u2026.\n- Show Stations (Overview, the menu bar) opens the station it is about.",
+      "path": "releases/QTakeSync-0.13.5-3400.zip",
+      "sha256": "9d00bdf29abe3e92e82ed5b2dd67c8538dd1d5955ad62d51583dbbf3d4109900",
+      "signature": "kedI+SHqdd6IdtsllubcnC+JrN6i+Oy9U04Tm0sG8kjA54qpHl8bhVMTMu57NsVHvB3DR4BN9T3UuS5PtDZmDQ==",
+      "size": 9926163,
+      "version": "0.13.5"
+    },
+    {
       "build": 3300,
       "daemonCDHash": "03a6751fe7458cada81e2e6495d88b04577edf9c",
       "minimumSystemVersion": "14.0",
