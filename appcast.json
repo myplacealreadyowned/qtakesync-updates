@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "build": 3500,
+      "daemonCDHash": "17bcc8405484019d04a38da7b85fd911c9b20506",
+      "minimumSystemVersion": "14.0",
+      "notes": "Accessibility and polish: VoiceOver reads every screen more clearly, and focus lands in the right place after you close a notice, a sheet or remove a project.\n\n### Changed\n- VoiceOver: station rows say their address and state; empty columns say \"Not applicable\"; the Service status shows the protocol on its own row.\n- Clearer wording: \"Select a station\", \"Different version\" (update QTakeSync on that station), and plain results for Check Refusal.\n- Accounts: Return on a selected account opens Change Password.\n- Merge Preview closes with Esc.",
+      "path": "releases/QTakeSync-0.13.6-3500.zip",
+      "sha256": "caffbc69447bdb3a5724f16fa822e5339c219e548f39c9d8637bd090baa27f28",
+      "signature": "XoW4vZOsAYyfhvGbnTpoy2rChI3+12p29j8z1g4YGUVRO4ny7fscWI+XDj7hCIdq2uy58wuLzpbx/gtIOdivAQ==",
+      "size": 9958059,
+      "version": "0.13.6"
+    },
+    {
       "build": 3400,
       "daemonCDHash": "bb57da46b6aac3d960878c4323a6feb344c2e0ad",
       "minimumSystemVersion": "14.0",
