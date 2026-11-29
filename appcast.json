@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "build": 3200,
+      "daemonCDHash": "abe3defaaedf3723dc5db7624c56e9e4b98bca83",
+      "minimumSystemVersion": "14.0",
+      "notes": "Access to a project is changed in the inspector: Add Member and the minus button next to a member, no separate window. The inspector also shows each station's collecting state and when its last clip came.\n\n### Changed\n- Access\u2026 opens the inspector at the Access section instead of a separate window. New Account\u2026 is offered there too.\n- Collecting clips in the inspector: one line per station (answering or not, state, reason, last clip with the date when it was not today).\n- VoiceOver says \"Access updated\" with the number of members after a change.",
+      "path": "releases/QTakeSync-0.13.3-3200.zip",
+      "sha256": "cb4a618fad63804f74efafbfda7ffc433f445b5c0bb6947a4b024803b6fc23c7",
+      "signature": "vx8rXpzeo5OpmAmuqBy0xrknd6d1vgW5gRjdfNDlA3/rufi4/F1DxklYqThGYbevWb470KG1vC2wYMBA/9iKBw==",
+      "size": 9752930,
+      "version": "0.13.3"
+    },
+    {
       "build": 3100,
       "daemonCDHash": "97642d10fd1ae9defbf0eb67e6720b94d58c9331",
       "minimumSystemVersion": "14.0",
