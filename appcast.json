@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "build": 3300,
+      "daemonCDHash": "03a6751fe7458cada81e2e6495d88b04577edf9c",
+      "minimumSystemVersion": "14.0",
+      "notes": "The upload plan is set in the project's inspector: select a project, open Upload, choose what to upload and the clouds, press Apply. The Upload pane shows the queue, the cloud accounts and a card for the project that uploads.\n\n### Changed\n- Upload This Project opens the inspector at Upload; the plan editor moved there from the Upload pane (Revert and Apply, \"Uploading now: X\" on other projects).\n- The Upload pane shows a Project card with Edit in Projects and Change in Settings\u2026.\n- Upload questions name the project and wait until another dialog is closed. A question that closes by itself no longer disconnects a cloud account.",
+      "path": "releases/QTakeSync-0.13.4-3300.zip",
+      "sha256": "20918c117f09d4987cb5fd14db6b9b78f8331beb5516fce482a74381969fed05",
+      "signature": "p9sY74FZXOUAJXo6ElGmqAVmgmWFgNLEXyuw3nmj39SyqOwMkBN80jw5TE2FHuZ8zzmTcHlICWrwZDisa2VADQ==",
+      "size": 9781323,
+      "version": "0.13.4"
+    },
+    {
       "build": 3200,
       "daemonCDHash": "abe3defaaedf3723dc5db7624c56e9e4b98bca83",
       "minimumSystemVersion": "14.0",
