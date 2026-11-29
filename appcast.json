@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "build": 3100,
+      "daemonCDHash": "97642d10fd1ae9defbf0eb67e6720b94d58c9331",
+      "minimumSystemVersion": "14.0",
+      "notes": "After an update macOS no longer stops the uploader, and QTAKE no longer shows a crash report for it. The update from 0.13.1 may still leave one such report; from 0.13.2 on there are none.\n\n### Fixed\n- The uploader was killed by macOS right after every update (\"Launch Constraint Violation\"), so uploads paused until it recovered and QTAKE showed a Crash Reporter window. The app now reloads the uploader after an update with the new build.",
+      "path": "releases/QTakeSync-0.13.2-3100.zip",
+      "sha256": "58cb892e2155778ba4cf20a098f0a6e28b5ea04155e9decc6394c24ef6d04cab",
+      "signature": "r1xeqfZJVozbh+JHzYf2f3Q8waXWhmF6bs9/Q6qJx4/VfRtqHWIvxmZjgjjrQ//mmKAqUCojwJfLuzlRoP0HAQ==",
+      "size": 9732807,
+      "version": "0.13.2"
+    },
+    {
       "build": 3000,
       "daemonCDHash": "70ede1e86ac76b941a98c47e51e5a5d6010f4da2",
       "minimumSystemVersion": "14.0",
