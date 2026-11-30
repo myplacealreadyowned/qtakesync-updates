@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "build": 3600,
+      "daemonCDHash": "37f013f147121333690f9e24331c91699e2c3585",
+      "minimumSystemVersion": "14.0",
+      "notes": "Extra files for a project: drop files from Finder on a project (its row or the Upload section of the inspector), or choose Upload Files\u2026. They go to \"QTake Uploads/<project>/Extras\" in the project's clouds, after the clips.\n\n### Added\n- Extras in the inspector's Upload section: the list of added files, Remove, Retry, and what each cloud is doing.\n- A file already in the cloud is not sent again; a different file with the same name is uploaded as \"name (2)\". Nothing in the cloud is overwritten.\n- Choose a cloud when the project has no upload plan and more than one cloud is connected.\n- macOS asks once for access to Documents, Desktop or Downloads for \"QTakeSync Uploader\". If access is refused, the list says so and opens Privacy Settings.\n\n### Changed\n- Yandex Disk uploads wait longer when the server pauses, so big files no longer restart from the beginning again and again.\n- \"Upload stalled, will retry\" and \"Finishing\u2026\" instead of \"no connection to the cloud\" and \"Uploading, 100%\".",
+      "path": "releases/QTakeSync-0.14.0-3600.zip",
+      "sha256": "a65c0b5b73b56ab645bcf0327e386260455105378d29f7da2547be168b8d8e91",
+      "signature": "DZ2ItIcJNEf0gMNQUrHDjtiIVRz4F9Ck2dxp92up+JzXJLSc93UOwew+dDRNBg9PXGzLuwlNwKuMIn1YcmfLCQ==",
+      "size": 10931967,
+      "version": "0.14.0"
+    },
+    {
       "build": 3500,
       "daemonCDHash": "17bcc8405484019d04a38da7b85fd911c9b20506",
       "minimumSystemVersion": "14.0",
